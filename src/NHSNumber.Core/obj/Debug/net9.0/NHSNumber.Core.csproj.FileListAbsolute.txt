@@ -1,0 +1,11 @@
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.AssemblyInfoInputs.cache
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.AssemblyInfo.cs
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.csproj.CoreCompileInputs.cache
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/bin/Debug/net9.0/NHSNumber.Core.deps.json
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/bin/Debug/net9.0/NHSNumber.Core.dll
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/bin/Debug/net9.0/NHSNumber.Core.pdb
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.dll
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/refint/NHSNumber.Core.dll
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/NHSNumber.Core.pdb
+/Users/jph/tmp/mark-demo/nhs-number-using-c-sharp/src/NHSNumber.Core/obj/Debug/net9.0/ref/NHSNumber.Core.dll
